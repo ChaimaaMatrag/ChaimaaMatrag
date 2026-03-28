@@ -1,15 +1,14 @@
 <div align="center">
-
-<!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Hi%20there,%20I'm%20Chaimaa!%20👋&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%26%20AI%20Student%20|%20ENSA%20El%20Jadida&descAlignY=55&descSize=18"/>
-
-<!-- Typing animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=Data+Science+%26+AI+Master+Student+%F0%9F%8E%93;Machine+Learning+Enthusiast+%F0%9F%A4%96;Always+learning%2C+always+growing+%F0%9F%8C%B1;Open+to+internship+opportunities+%F0%9F%9A%80)](https://git.io/typing-svg)
-
+ 
+<!-- Typing animation Header -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=700&height=80&lines=Hi+there%2C+I'm+Chaimaa!+%F0%9F%91%8B;Data+Science+%26+AI+Student+%F0%9F%8E%93;ENSA+El+Jadida+%F0%9F%87%B2%F0%9F%87%A6)](https://github.com/ChaimaaMatrag)
+ 
+<!-- Subtitle Typing animation -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6E40C9&center=true&vCenter=true&width=600&lines=Machine+Learning+Enthusiast+%F0%9F%A4%96;Always+learning%2C+always+growing+%F0%9F%8C%B1;Open+to+internship+opportunities+%F0%9F%9A%80)](https://github.com/ChaimaaMatrag)
+ 
 </div>
-
+ 
 ---
-
 ## 🙋‍♀️ About Me
 
 ```python
@@ -44,14 +43,17 @@ chaimaa = {
 ---
 
 ## 📊 GitHub Stats
-
+ 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=ChaimaaMatrag&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=ChaimaaMatrag&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github"/>
   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChaimaaMatrag&layout=compact&langs_count=7&theme=tokyonight&hide_border=true"/>
 </div>
-
+ 
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=ChaimaaMatrag&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</div>
+ 
 ---
-
 ## 🎯 Currently
 
 - 📚 Studying **Data Science & AI** at ENSA El Jadida
