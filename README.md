@@ -45,7 +45,7 @@ chaimaa = {
 ## 📊 GitHub Stats
  
 <div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=ChaimaaMatrag&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github"/>
+  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ChaimaaMatrag&theme=tokyonight"/>
   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChaimaaMatrag&layout=compact&langs_count=7&theme=tokyonight&hide_border=true"/>
 </div>
  
